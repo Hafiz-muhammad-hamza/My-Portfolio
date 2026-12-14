@@ -1,0 +1,134 @@
+/* =============== FOOTER SECTION ================ */
+.hx-footer {
+  background: linear-gradient(
+    120deg,
+    #12070D,
+    #2A0710,
+    #12070D
+  );
+  border-top: 1px solid rgba(225, 29, 46, 0.5);
+  padding: 25px 6%;
+}
+
+.hx-footer-container {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.hx-footer-logo {
+  font-size: 35px;
+  font-weight: 900;
+  font-style: italic;
+  color: #fff;
+  text-decoration: none;
+  letter-spacing: -2px;
+  cursor: pointer;
+}
+
+.hx-footer-logo::first-letter {
+  color: #e11d2e;
+}
+
+.hx-footer-logo:hover{
+  color: #e11d2e;
+}
+
+.hx-copyright {
+  color: #d4d4d8;
+  font-size: 15px;
+  text-align: center;
+}
+
+.hx-copyright span {
+  color: #e11d2e;
+  font-weight: 700;
+}
+
+.hx-footer-social {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hx-footer-social a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #e11d2e;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 19px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 0 10px rgba(225, 29, 46, 0.2);
+}
+
+.hx-footer-social a:hover {
+  background: #e11d2e;
+  color: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(225, 29, 46, 0.6);
+}
+
+/* =============== FOOTER RESPONSIVE ================ */
+@media (max-width: 650px) {
+  .hx-footer-container {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .hx-footer {
+    padding: 25px 15px;
+  }
+
+  .hx-footer-logo {
+    font-size: 30px;
+  }
+
+  .hx-copyright {
+    font-size: 13px;
+  }
+}
+
+/* =============== HERO BACKGROUND ================ */
+.hx-hero {
+  background-color: #12070D;
+
+  background-image:
+    radial-gradient(
+      ellipse at 50% 5%,
+      rgba(92, 11, 18, 0.35) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 48% 48%,
+      rgba(163, 14, 37, 0.22) 0%,
+      rgba(92, 11, 18, 0.28) 25%,
+      transparent 58%
+    ),
+    radial-gradient(
+      ellipse at 18% 55%,
+      rgba(42, 7, 16, 0.75) 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 80% 60%,
+      rgba(42, 7, 16, 0.45) 0%,
+      transparent 50%
+    ),
+    linear-gradient(
+      135deg,
+      #12070D 0%,
+      #2A0710 45%,
+      #12070D 100%
+    );
+
+  background-repeat: no-repeat;
+  background-size: cover;
+}

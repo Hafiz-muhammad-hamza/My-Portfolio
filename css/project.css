@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Dancing+Script:wght@400..700&display=swap');
+/* ===== Projects Section ===== */
+.hx-projects {
+  --ink: #111111;
+  --muted: #555555;
+  --accent: #e11d2e;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  background: #fff;
+  color: var(--ink);
+  padding: 90px 20px;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.hx-projects *,
+.hx-projects *::before,
+.hx-projects *::after {
+  box-sizing: border-box;
+}
+
+.hx-projects-container {
+  max-width: 1136px;
+  margin: 0 auto;
+}
+
+/* ===== Heading ===== */
+.hx-projects-heading {
+  position: relative;
+  text-align: center;
+  margin-bottom: 56px;
+  animation: hx-rise 0.8s var(--ease) backwards;
+}
+
+/* ===== My Work Badge ===== */
+.hx-projects-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 21px;
+  border: 1px solid rgba(225, 29, 46, 0.15);
+  border-radius: 50px;
+  background: linear-gradient(135deg, #fff3f4, #fff);
+  color: var(--accent);
+  font-family: 'Black Ops One', cursive;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 20px rgba(225, 29, 46, 0.07);
+  transition: all 0.4s var(--ease);
+}
+
+.hx-projects-label::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px rgba(225, 29, 46, 0.6);
+  animation: hx-dot-pulse 1.8s infinite;
+}
+
+.hx-projects-label:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(225, 29, 46, 0.13);
+}
+
+/* ===== Main Heading ===== */
+.hx-projects-heading h2 {
+  margin: 10px 0 0;
+   font-family: "Black Ops One", system-ui;
+   font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 1px;
+  color: #151515;
+}
+
+.hx-projects-heading h2 span {
+  display: inline-block;
+  position: relative;
+  padding: 0 3px;
+   font-family: "Black Ops One", system-ui;
+  font-weight: 700;
+  background: linear-gradient(110deg, #e11d2e 10%, #ff5260 55%, #a80d20 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Heading Description ===== */
+.hx-projects-heading p {
+  max-width: 520px;
+  margin: 0 auto 0;
+  color: #5c5a5a;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.98rem;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.15px;
+}
+
+/* ===== Projects Grid ===== */
+.hx-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 350px));
+  justify-content: center;
+  align-items: stretch;
+  gap: 28px;
+}
+
+/* ===== Project Card ===== */
+.hx-project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border: 1px solid #eeeeee;
+  border-radius: 22px;
+  padding: 12px;
+  box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.18);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease), border-color 0.4s;
+  animation: hx-rise 0.9s var(--ease) backwards;
+}
+
+.hx-project-card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.hx-project-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* ===== Card Hover ===== */
+.hx-project-card:hover,
+.hx-project-card:focus-within {
+  transform: perspective(900px) translateY(-14px) rotateX(3deg) scale(1.02);
+  border-color: var(--accent);
+  box-shadow: 0 30px 45px -22px var(--accent);
+}
+
+/* ===== Project Image ===== */
+.hx-project-image {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f7f7f7;
+}
+
+.hx-project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease);
+}
+
+/* ===== Image Shine ===== */
+.hx-project-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 65%
+  );
+  transform: translateX(-110%);
+  transition: transform 0.8s var(--ease);
+  pointer-events: none;
+}
+
+.hx-project-card:hover img {
+  transform: scale(1.12) rotate(1.5deg);
+}
+
+.hx-project-card:hover .hx-project-image::after {
+  transform: translateX(110%);
+}
+
+/* ===== Project Content ===== */
+.hx-project-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px 10px 8px;
+}
+
+.hx-project-content h3 {
+  margin: 0 0 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  transition: color 0.3s, transform 0.4s var(--ease);
+}
+
+.hx-project-card:hover h3 {
+  color: var(--accent);
+  transform: translateX(5px);
+}
+
+/* ===== Project Description ===== */
+.hx-project-content p {
+  height: 4.95em;
+  min-height: 4.95em;
+  max-height: 4.95em;
+  flex: 0 0 4.95em;
+  margin: 0;
+  color: var(--muted);
+  font-family: monospace;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  overflow: hidden;
+}
+
+/* ===== Technology Tags ===== */
+.hx-project-tech {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  border-top: 1px solid #eeeeee;
+  padding-top: 18px;
+  margin: 20px 0 22px;
+}
+
+.hx-project-tech span {
+  padding: 6px 14px;
+  border: 1px solid #eeeeee;
+  border-radius: 9px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.3s var(--ease);
+}
+
+.hx-project-tech span:hover {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+/* ===== Project Buttons ===== */
+.hx-project-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.hx-project-buttons a,
+.hx-view-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid var(--accent);
+  border-radius: 50px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.3s var(--ease), box-shadow 0.3s, background 0.3s, color 0.3s;
+}
+
+.hx-project-buttons a {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.hx-btn-live {
+  background: var(--accent);
+  color: #fff;
+}
+
+.hx-btn-watch {
+  background: #fff;
+  color: var(--accent);
+}
+
+.hx-project-buttons a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 18px -10px var(--accent);
+}
+
+.hx-btn-watch:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.hx-project-buttons i {
+  transition: transform 0.4s var(--ease);
+}
+
+.hx-btn-live:hover i {
+  transform: translate(3px, -3px);
+}
+
+.hx-btn-live:hover{
+  background-color: white;
+  color: #a80d20;
+}
+
+.hx-btn-watch:hover i {
+  transform: rotate(360deg) scale(1.2);
+}
+
+/* ===== View All ===== */
+.hx-projects-footer {
+  text-align: center;
+  margin-top: 56px;
+}
+
+.hx-view-all {
+  padding: 14px 32px;
+  color: #fff;
+  background: var(--accent);
+}
+
+.hx-view-all:hover {
+  background: #fff;
+  color: var(--accent);
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 16px 26px -12px var(--accent);
+}
+
+.hx-view-all i {
+  transition: transform 0.3s var(--ease);
+}
+
+.hx-view-all:hover i {
+  transform: translateX(7px);
+}
+
+/* ===== Focus ===== */
+.hx-projects a:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* ===== Animations ===== */
+@keyframes hx-rise {
+  from {
+    opacity: 0;
+    translate: 0 60px;
+    scale: 0.94;
+  }
+}
+
+@keyframes hx-dot-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(225, 29, 46, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(225, 29, 46, 0);
+  }
+}
+
+/* ===== Scroll Animation ===== */
+@supports (animation-timeline: view()) {
+  .hx-projects-heading,
+  .hx-project-card {
+    animation: hx-rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 60%;
+  }
+}
+
+@media (max-width:560px) {
+  .hx-projects-heading p{
+    font-size: 1.3rem;
+  }
+}
+/* ===== Mobile Responsive ===== */
+@media (max-width: 480px) {
+  .hx-projects {
+    padding: 60px 14px;
+  }
+
+  .hx-projects-heading {
+    margin-bottom: 42px;
+  }
+
+  .hx-projects-heading h2 {
+    font-size: 1.5rem;
+    letter-spacing: 0;
+  }
+
+  .hx-projects-heading p {
+    font-size: 0.9rem;
+    padding: 0 8px;
+  }
+
+  .hx-projects-label {
+    font-size: 0.75rem;
+    padding: 8px 17px;
+  }
+
+  .hx-projects-grid {
+    gap: 22px;
+  }
+}
+
+/* ===== Reduced Motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  .hx-projects *,
+  .hx-projects *::before,
+  .hx-projects *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

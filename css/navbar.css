@@ -1,0 +1,276 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===================== NAVBAR CONTAINER ========================= */
+.radial-nav {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 50px;
+  height: 50px;
+  z-index: 999999;
+}
+
+/* ==================== MAIN TOGGLE BUTTON ======================= */
+.nav-toggle {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #e63946;
+  color: #ffffff;
+  font-size: 23px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 25px rgba(230, 57, 70, 0.30);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.nav-toggle:hover {
+  transform: scale(1.07);
+  box-shadow: 0 10px 30px rgba(230, 57, 70, 0.42);
+}
+
+.nav-toggle:active {
+  transform: scale(0.94);
+}
+
+.nav-toggle:focus-visible,
+.nav-item:focus-visible {
+  outline: 3px solid #e63946;
+  outline-offset: 4px;
+}
+
+.nav-toggle i {
+  transition: transform 0.4s ease;
+}
+
+.radial-nav.active .nav-toggle i {
+  transform: rotate(180deg);
+}
+
+/* ================ NAVIGATION ITEMS WRAPPER ===================== */
+
+.nav-items {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.radial-nav.active .nav-items {
+  pointer-events: auto;
+}
+
+.nav-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 38px;
+  height: 38px;
+  margin: -19px 0 0 -19px;
+  border-radius: 50%;
+  background: #f1f4f9;
+  color: #0f1220;
+  display: grid;
+  place-items: center;
+  font-size: 16px;
+  text-decoration: none;
+  border: 1px solid #e9ebf0;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.10);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0) scale(0);
+  pointer-events: none;
+  transition:
+    transform 0.45s cubic-bezier(0.55, 0, 0.1, 1),
+    opacity 0.35s ease,
+    visibility 0s linear 0.65s,
+    background 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* ================== ICON HOVER ===================== */
+
+.nav-item:hover,
+.nav-item.current {
+  background: #e63946;
+  color: #ffffff;
+  border-color: #e63946;
+  box-shadow: 0 7px 20px rgba(230, 57, 70, 0.28);
+  z-index: 5;
+}
+
+/* ================ SECTION NAME TOOLTIP =================== */
+
+.nav-item span {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  padding: 5px 8px;
+  background:black ;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-radius: 6px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.nav-item:hover span,
+.nav-item:focus-visible span {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) translateX(0);
+}
+
+.nav-contact span {
+  right: auto;
+  top: auto;
+  left: 50%;
+  bottom: calc(100% + 10px);
+  transform: translateX(-50%) translateY(6px);
+}
+
+.nav-contact:hover span,
+.nav-contact:focus-visible span {
+  transform: translateX(-50%) translateY(0);
+}
+
+/* ========================= OPEN NAVBAR ==================== */
+
+.radial-nav.active .nav-item {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
+    opacity 0.3s ease,
+    visibility 0s;
+}
+
+.radial-nav.active .nav-home {
+  transform: translate(0px, -135px);
+  transition-delay: 0s;
+}
+
+.radial-nav.active .nav-about {
+  transform: translate(-42px, -128px);
+  transition-delay: 0.04s;
+}
+
+.radial-nav.active .nav-skills {
+  transform: translate(-79px, -109px);
+  transition-delay: 0.08s;
+}
+
+.radial-nav.active .nav-projects {
+  transform: translate(-109px, -79px);
+  transition-delay: 0.12s;
+}
+
+.radial-nav.active .nav-services {
+  transform: translate(-128px, -42px);
+  transition-delay: 0.16s;
+}
+
+.radial-nav.active .nav-contact {
+  transform: translate(-135px, 0px);
+  transition-delay: 0.20s;
+}
+
+/* =============== CLOSE NVBAR =================== */
+
+.radial-nav:not(.active) .nav-home {
+  transition-delay: 0.20s, 0.20s, 0.65s, 0s, 0s, 0s;
+}
+
+.radial-nav:not(.active) .nav-about {
+  transition-delay: 0.16s, 0.16s, 0.65s, 0s, 0s, 0s;
+}
+
+.radial-nav:not(.active) .nav-skills {
+  transition-delay: 0.12s, 0.12s, 0.65s, 0s, 0s, 0s;
+}
+
+.radial-nav:not(.active) .nav-projects {
+  transition-delay: 0.08s, 0.08s, 0.65s, 0s, 0s, 0s;
+}
+
+.radial-nav:not(.active) .nav-services {
+  transition-delay: 0.04s, 0.04s, 0.65s, 0s, 0s, 0s;
+}
+
+.radial-nav:not(.active) .nav-contact {
+  transition-delay: 0s, 0s, 0.65s, 0s, 0s, 0s;
+}
+
+/* =============== MOBILE RESPONSIVE ================== */
+
+@media (max-width: 480px) {
+
+  .radial-nav {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .nav-item {
+    width: 30px;
+    height: 30px;
+   margin: -15px 0 0 -15px;
+    font-size: 15px;
+  }
+
+  /* Mobile Arc Positions */
+
+  .radial-nav.active .nav-home {
+    transform: translate(0px, -122px);
+  }
+
+  .radial-nav.active .nav-about {
+    transform: translate(-38px, -116px);
+  }
+
+  .radial-nav.active .nav-skills {
+    transform: translate(-72px, -99px);
+  }
+
+  .radial-nav.active .nav-projects {
+    transform: translate(-99px, -72px);
+  }
+
+  .radial-nav.active .nav-services {
+    transform: translate(-116px, -38px);
+  }
+
+  .radial-nav.active .nav-contact {
+    transform: translate(-122px, 0px);
+  }
+  
+}
+
+/* ================ ACCESSIBILITY ==================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .nav-item,
+  .nav-toggle,
+  .nav-toggle i {
+    transition: none !important;
+  }
+}

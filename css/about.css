@@ -1,0 +1,312 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* =============== ABOUT SECTION ================ */
+.hx-about {
+  position: relative;
+  width: 100%;
+  padding: 100px 7.5%;
+  overflow: hidden;
+  isolation: isolate;
+  background: #ffffff;
+  color: #171923;
+}
+.hx-about-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+/* =============== BACKGROUND GLOW =============== */
+.hx-about::before {
+  content: "";
+  position: absolute;
+  top: -180px;
+  left: 30%;
+  width: 500px;
+  height: 400px;
+  background: rgba(227, 38, 58, 0.08);
+  filter: blur(130px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+.hx-about::after {
+  content: "";
+  position: absolute;
+  right: -180px;
+  bottom: -180px;
+  width: 400px;
+  height: 400px;
+  background: rgba(40, 100, 255, 0.07);
+  filter: blur(130px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+/* =============== SECTION LABEL =============== */
+.hx-about-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: #d92342;
+  font-family: monospace;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+.hx-about-label span {
+  width: 27px;
+  height: 2px;
+  background: #d92342;
+  border-radius: 5px;
+}
+/* =============== MAIN HEADING ================ */
+.hx-about-title {
+  max-width: 1200px;
+  margin: 0 0 55px;
+  color: #171923;
+  font-family: "Edu VIC WA NT Hand", cursive;
+  font-size: clamp(34px, 3.8vw, 54px);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -1.5px;
+}
+.hx-about-title span {
+  color: #e3263a;
+  font-weight: 800;
+}
+/* =============== CONTENT LAYOUT ================ */
+.hx-about-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 390px;
+  align-items: center;
+  gap: 80px;
+}
+/* =============== LEFT INFORMATION ================ */
+.hx-about-info {
+  width: 100%;
+  max-width: 1000px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+.hx-about-description {
+  margin: 0 0 23px;
+  color: #555b68;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 17px;
+  line-height: 1.85;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+}
+.hx-about-description strong {
+  color: #171923;
+  font-weight: 700;
+}
+/* =============== RESUME BUTTON ============== */
+.hx-about-resume {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-top: 18px;
+  padding: 19px 29px;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  background: linear-gradient(110deg, #e3263a, #ff5268);
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+.hx-about-resume i {
+  font-size: 15px;
+  transition: transform 0.35s ease;
+}
+.hx-about-resume:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(227, 38, 58, 0.25), 0 0 20px rgba(40, 100, 255, 0.12);
+  border-color: rgba(227, 38, 58, 0.3);
+}
+.hx-about-resume:hover i {
+  transform: translateY(3px);
+}
+/* =============== PROFILE IMAGE ============== */
+.hx-about-image {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  height: 390px;
+  border: 1px solid rgba(227, 38, 58, 0.25);
+  border-radius: 24px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #35131e, #101426 75%);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+  transition: all 0.45s ease;
+}
+.hx-about-image:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 82, 104, 0.65);
+  box-shadow: 0 20px 55px rgba(227, 38, 58, 0.16);
+}
+.hx-about-image-glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(227, 38, 58, 0.18), transparent 65%);
+  z-index: 1;
+  pointer-events: none;
+}
+.hx-about-image img {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: translateX(-50%);
+  transition: transform 0.6s ease;
+}
+.hx-about-image:hover img {
+  transform: translateX(-50%) scale(1.05);
+}
+/* =============== IMAGE AVAILABILITY TAG ============= */
+.hx-about-image-tag {
+  position: absolute;
+  left: 15px;
+  bottom: 15px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9px;
+  background: rgba(9, 11, 23, 0.82);
+  backdrop-filter: blur(12px);
+  color: #e6e9f4;
+  font-size: 11px;
+  font-weight: 600;
+}
+.hx-about-image-tag span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #42d99a;
+  box-shadow: 0 0 10px #42d99a;
+}
+/* =============== SCROLL ANIMATION ============== */
+.hx-about .hx-about-label,
+.hx-about .hx-about-title,
+.hx-about .hx-about-info,
+.hx-about .hx-about-image {
+  opacity: 1;
+  visibility: visible;
+}
+.hx-about.is-visible .hx-about-label {
+  animation: aboutFadeUp 0.7s ease both;
+}
+.hx-about.is-visible .hx-about-title {
+  animation: aboutFadeUp 0.8s ease 0.1s both;
+}
+.hx-about.is-visible .hx-about-info {
+  animation: aboutFadeUp 0.9s ease 0.2s both;
+}
+.hx-about.is-visible .hx-about-image {
+  animation: aboutFadeUp 0.9s ease 0.3s both;
+}
+@keyframes aboutFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =============== TABLET RESPONSIVE ================ */
+@media (max-width: 1000px) {
+  .hx-about {
+    padding: 85px 6%;
+  }
+  .hx-about-content {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 40px;
+  }
+  .hx-about-image {
+    height: 340px;
+  }
+  .hx-about-title {
+    font-size: 43px;
+  }
+  .hx-about-description {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+}
+/* =============== MOBILE RESPONSIVE ================ */
+@media (max-width: 768px) {
+  .hx-about {
+    padding: 75px 6%;
+  }
+  .hx-about-title {
+    margin-bottom: 35px;
+    font-size: 36px;
+    letter-spacing: -0.8px;
+  }
+  .hx-about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .hx-about-description {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 19px;
+  }
+  .hx-about-image {
+    max-width: 420px;
+    height: 400px;
+    margin: 0 auto;
+  }
+}
+/* =============== SMALL MOBILE ================ */
+@media (max-width: 480px) {
+  .hx-about {
+    padding: 65px 22px;
+  }
+  .hx-about-label {
+    font-size: 13px;
+    letter-spacing: 2.5px;
+  }
+  .hx-about-title {
+    font-size: 30px;
+    line-height: 1.4;
+  }
+  .hx-about-description {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 21px;
+  }
+  .hx-about-resume {
+    width: 100%;
+    padding: 17px;
+    font-size: 15px;
+  }
+  .hx-about-image {
+    height: 350px;
+    border-radius: 18px;
+  }
+}
+/* =============== REDUCED MOTION ================ */
+@media (prefers-reduced-motion: reduce) {
+  .hx-about *,
+  .hx-about *::before,
+  .hx-about *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
