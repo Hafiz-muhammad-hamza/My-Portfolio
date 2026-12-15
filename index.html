@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="/css/project.css" />
     <link rel="stylesheet" href="/css/services.css" />
     <link rel="stylesheet" href="/css/contact.css" />
-    <link rel="stylesheet" href="/css/footer.css">
+    <link rel="stylesheet" href="/css/footer.css" />
   </head>
   <body>
     <!--========== Navbar ==========-->
@@ -549,8 +549,9 @@
           <!-- =============== CONTACT DETAILS ================ -->
           <div class="hx-contact-info">
             <a
-              href="mailto:hafizhamzaashraf295@gmail.com"
+              href="javascript:void(0)"
               class="hx-contact-card"
+              onclick="copyEmail()"
             >
               <div class="hx-contact-icon">
                 <i class="fa-solid fa-envelope"></i>
@@ -684,48 +685,48 @@
           </div>
         </div>
       </section>
-
-      <!--=========== Footer ==========-->
-
-      <footer class="hx-footer">
-        <div class="hx-footer-container">
-          <!-- HMH LOGO -->
-          <h2 class="hx-footer-logo">HMH</h2>
-
-          <!-- COPYRIGHT -->
-          <p class="hx-copyright">
-            © 2026 <span>HMH.</span> All Rights Reserved.
-          </p>
-
-          <!-- SOCIAL LINKS -->
-          <div class="hx-footer-social">
-            <a
-              href="https://github.com/Hafiz-muhammad-hamza"
-              target="_blank"
-              aria-label="GitHub"
-            >
-              <i class="fa-brands fa-github"></i>
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/hafiz-muhammad-hamza-015848448/"
-              target="_blank"
-              aria-label="LinkedIn"
-            >
-              <i class="fa-brands fa-linkedin-in"></i>
-            </a>
-
-            <a
-              href="https://wa.me/923290065198"
-              target="_blank"
-              aria-label="WhatsApp"
-            >
-              <i class="fa-brands fa-whatsapp"></i>
-            </a>
-          </div>
-        </div>
-      </footer>
     </main>
+
+    <!--=========== Footer ==========-->
+
+    <footer class="hx-footer">
+      <div class="hx-footer-container">
+        <!-- HMH LOGO -->
+        <h2 class="hx-footer-logo">HMH</h2>
+
+        <!-- COPYRIGHT -->
+        <p class="hx-copyright">
+          © 2026 <span>HMH.</span> All Rights Reserved.
+        </p>
+
+        <!-- SOCIAL LINKS -->
+        <div class="hx-footer-social">
+          <a
+            href="https://github.com/Hafiz-muhammad-hamza"
+            target="_blank"
+            aria-label="GitHub"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/hafiz-muhammad-hamza-015848448/"
+            target="_blank"
+            aria-label="LinkedIn"
+          >
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a
+            href="https://wa.me/923290065198"
+            target="_blank"
+            aria-label="WhatsApp"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="/js/navbar.js"></script>
     <script src="/js/reveal.js"></script>
